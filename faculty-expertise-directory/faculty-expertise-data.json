@@ -2239,6 +2239,30 @@
     ]
   },
   {
+    "name": "Jim Vanderslice",
+    "lastName": "Vanderslice",
+    "email": "vanderslice.ja@gmail.com",
+    "university": "University of Utah",
+    "department": "Family Medicine & Public Health, Division of Public Health",
+    "title": "Professor & Division Chief",
+    "website": "",
+    "specific": "Private well contamination; Water contamination & health; Waterborne antimicrobial resistance; Wastewater monitoring",
+    "specificItems": [
+      "Private well contamination",
+      "Water contamination & health",
+      "Waterborne antimicrobial resistance",
+      "Wastewater monitoring"
+    ],
+    "challenges": [
+      "Water quality and ecosystems",
+      "Water use and demand"
+    ],
+    "regions": [
+      "Colorado River Basin",
+      "Utah Statewide"
+    ]
+  },
+  {
     "name": "Luguang Wang",
     "lastName": "Wang",
     "email": "luguang.wang@usu.edu",
