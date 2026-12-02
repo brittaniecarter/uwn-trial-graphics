@@ -91,9 +91,10 @@
     "department": "Earth Science",
     "title": "Assistant Professor",
     "website": "https://www.uvu.edu/directory/employee/?id=cnpHclVUQkpZU05VV2VwZ0poMERSUT09",
-    "specific": "Fluvial geomorphology",
+    "specific": "Fluvial geomorphology; Hydrology",
     "specificItems": [
-      "Fluvial geomorphology"
+      "Fluvial geomorphology",
+      "Hydrology"
     ],
     "challenges": [
       "Water quantity and distribution",
@@ -2399,6 +2400,30 @@
     "regions": [
       "Utah Statewide"
     ]
+  },
+  {
+    "name": "Rachel Wood",
+    "lastName": "Wood",
+    "email": "rachel.wood@byu.edu",
+    "university": "Brigham Young University",
+    "department": "Biology & Conservation",
+    "title": "Assistant Professor",
+    "website": "https://biology.byu.edu/wood-lab",
+    "specificItems": [
+      "Nitrogen & phosphorus cycling & limitation",
+      "Phytoplankton communities",
+      "Harmful algal blooms",
+      "Wetland ecology",
+      "Biogeochemistry"
+    ],
+    "challenges": [
+      "Water quality and ecosystems"
+    ],
+    "regions": [
+      "Northern Utah",
+      "Great Salt Lake Basin"
+    ],
+    "specific": "Nitrogen & phosphorus cycling & limitation; Phytoplankton communities; Harmful algal blooms; Wetland ecology; Biogeochemistry"
   },
   {
     "name": "Wayne Wurtsbaugh",
