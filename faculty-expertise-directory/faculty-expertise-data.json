@@ -84,6 +84,27 @@
     "regions": []
   },
   {
+    "name": "Rachel Atkins",
+    "lastName": "Atkins",
+    "email": "rachel.atkins@uvu.edu",
+    "university": "Utah Valley University",
+    "department": "Earth Science",
+    "title": "Assistant Professor",
+    "website": "https://www.uvu.edu/directory/employee/?id=cnpHclVUQkpZU05VV2VwZ0poMERSUT09",
+    "specific": "Fluvial geomorphology",
+    "specificItems": [
+      "Fluvial geomorphology"
+    ],
+    "challenges": [
+      "Water quantity and distribution",
+      "Hazards"
+    ],
+    "regions": [
+      "Northern Utah",
+      "Colorado River Basin"
+    ]
+  },
+  {
     "name": "Michelle Baker",
     "lastName": "Baker",
     "email": "michelle.baker@usu.edu",
